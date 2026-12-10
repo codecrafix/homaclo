@@ -177,9 +177,9 @@ document.addEventListener('change',async e=>{
 });
 })();
 
-/* ===== Solar Panel Cleaning booking (3-30kW dropdown, panels x ₹100, minimum 5 panels) + services button alignment ===== */
+/* ===== Solar Panel Cleaning booking (3-30kW dropdown, panels x ₹80, minimum 5 panels) + services button alignment ===== */
 (function(){
-const MINP=5,SOL={on:false,kw:3,panels:0},PP=100,MAXP=500;
+const MINP=5,SOL={on:false,kw:3,panels:0},PP=80,MAXP=500;
 window.SOL=SOL;
 window.SOL_MIN=MINP;
 const KWS=Array.from({length:28},(_,i)=>i+3);

@@ -295,7 +295,7 @@ class _HomeWebHeroState extends State<HomeWebHero>
                 children: [
                   Container(color: const Color(0xFF0B2A52)),
                   _webImage(8, fallback: _tankArt()),
-                  _badge('Starting ₹1,000', at: Alignment.topLeft),
+                  _badge('Starting ₹799', at: Alignment.topLeft),
                   _badge('Fixed, upfront pricing', at: Alignment.bottomRight),
                 ],
               ),
@@ -431,7 +431,7 @@ class HomeWebStats extends StatelessWidget {
     return Column(
       children: [
         row(
-          const _Stat(prefix: '₹', value: 1000, label: 'Starting price'),
+          const _Stat(prefix: '₹', value: 799, label: 'Starting price'),
           const _Stat(value: 5, label: 'Tank sizes'),
         ),
         const SizedBox(height: 12),

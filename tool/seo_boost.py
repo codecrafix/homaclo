@@ -28,7 +28,7 @@ KEYWORDS = (
 EXTRA = (
     '<h2>Home cleaning, wash, repair and maintenance in Satna</h2>'
     '<p>Homaclo is a Satna home services app and an easy Urban Company style alternative for local families. '
-    'Water tank cleaning (overhead tanks and underground sumps, 500L to 2000L, from ₹1,000) can be booked online today. '
+    'Water tank cleaning (overhead tanks and underground sumps, 500L to 2000L, from ₹799) can be booked online today. '
     'We are adding home deep cleaning, bathroom, kitchen and sofa cleaning, solar panel cleaning, car and bike wash at home, '
     'and home repair and maintenance such as plumber, electrician, carpenter, AC service, RO service and painting.</p>'
 )

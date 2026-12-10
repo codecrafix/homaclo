@@ -40,7 +40,7 @@ class HomeServicesWidget extends StatelessWidget {
           iconColor: AppTheme.tealAccent,
           iconBg: AppTheme.tealLight,
           title: 'Water Tank Cleaning',
-          subtitle: '500L — 2000L • Starting ₹1,000',
+          subtitle: '500L — 2000L • Starting ₹799',
           features: const ['5-Stage Clean', 'TDS Tested', 'Certified'],
           buttonLabel: 'Book Now',
           buttonColor: AppTheme.tealAccent,
@@ -50,13 +50,13 @@ class HomeServicesWidget extends StatelessWidget {
           },
         ),
         const SizedBox(height: 12),
-        // Solar Maintenance & Repair — bookable, flat ₹1,000 (same as website)
+        // Solar Maintenance & Repair — bookable, flat ₹799 (same as website)
         _ServiceCard(
           icon: Icons.solar_power_rounded,
           iconColor: AppTheme.warning,
           iconBg: AppTheme.warning.withAlpha(26),
           title: 'Solar Maintenance & Repair',
-          subtitle: 'Inverter check, wiring & panel repair • ₹1,000',
+          subtitle: 'Inverter check, wiring & panel repair • ₹799',
           features: const [],
           buttonLabel: 'Book Now',
           buttonColor: AppTheme.tealAccent,
@@ -72,7 +72,7 @@ class HomeServicesWidget extends StatelessWidget {
           iconColor: AppTheme.warning,
           iconBg: AppTheme.warning.withAlpha(26),
           title: 'Solar Panel Cleaning',
-          subtitle: '3kW — 30kW • ₹100 per panel',
+          subtitle: '3kW — 30kW • ₹80 per panel',
           features: const ['Dust & Grime Removal', 'Any System Size'],
           buttonLabel: 'Book Now',
           buttonColor: AppTheme.tealAccent,

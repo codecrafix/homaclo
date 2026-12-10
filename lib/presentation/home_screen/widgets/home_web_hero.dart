@@ -10,7 +10,7 @@ import './home_web_sections.dart' show homeServicesKey;
 
 /// Home hero, laid out like the website: full-width navy section (no extra
 /// card margin), 24 px side padding and a landscape photo with the two
-/// website badges ("Fixed, upfront pricing" top right, "Starting ₹1,000"
+/// website badges ("Fixed, upfront pricing" top right, "Starting ₹799"
 /// bottom left).
 class HomeHero extends StatelessWidget {
   const HomeHero({super.key});
@@ -191,7 +191,7 @@ class HomeHero extends StatelessWidget {
                     fg: Colors.white,
                   ),
                   _badge(
-                    'Starting ₹1,000',
+                    'Starting ₹799',
                     at: Alignment.bottomLeft,
                     bg: const Color(0xFF10B981),
                     fg: ink,

@@ -122,7 +122,7 @@ class HomeHeroBannerWidget extends StatelessWidget {
                   Row(
                     children: [
                       Text(
-                        'Starting ₹1,000',
+                        'Starting ₹799',
                         style: GoogleFonts.plusJakartaSans(
                           fontSize: 16,
                           fontWeight: FontWeight.w800,

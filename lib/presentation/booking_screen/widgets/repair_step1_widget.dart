@@ -6,7 +6,7 @@ import '../../../theme/app_theme.dart';
 import '../../../widgets/picker_sheet.dart';
 
 /// Step 1 (Solar Maintenance & Repair): problem type + description, flat
-/// ₹1,000 service charge — same as the website.
+/// ₹799 service charge — same as the website.
 class RepairStep1Widget extends StatefulWidget {
   final VoidCallback onNext;
   const RepairStep1Widget({required this.onNext, super.key});

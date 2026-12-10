@@ -17,16 +17,16 @@ class _HomePriceChipsWidgetState extends State<HomePriceChipsWidget> {
   int _selectedIndex = 2; // 1000L highlighted by default
 
   final List<Map<String, dynamic>> _pricingData = [
-    {'size': '500L', 'price': 1000},
-    {'size': '750L', 'price': 1500},
-    {'size': '1000L', 'price': 1800},
-    {'size': '1500L', 'price': 2000},
-    {'size': '2000L', 'price': 2500},
+    {'size': '500L', 'price': 799},
+    {'size': '750L', 'price': 999},
+    {'size': '1000L', 'price': 1299},
+    {'size': '1500L', 'price': 1599},
+    {'size': '2000L', 'price': 1999},
   ];
 
   String _formatPrice(int price) {
     if (price >= 1000) {
-      return '₹${(price / 1000).toStringAsFixed(price % 1000 == 0 ? 0 : 1)},${price % 1000 == 0 ? '000' : (price % 1000).toString().padLeft(3, '0')}';
+      return '₹${price ~/ 1000},${(price % 1000).toString().padLeft(3, '0')}';
     }
     return '₹$price';
   }

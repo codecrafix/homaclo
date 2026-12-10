@@ -22,16 +22,16 @@ LINKS = ('<p><a href="/">Home</a> · <a href="/services">Services &amp; pricing<
 PAGES = {
     'services': dict(
         t='Services & Pricing: Water Tank Cleaning, Home Cleaning & Maintenance | Homaclo',
-        d='Homaclo services and fixed pricing in Satna: water tank cleaning from ₹1,000 (500L to 2000L), plus home cleaning, solar panel cleaning, repair and maintenance.',
+        d='Homaclo services and fixed pricing in Satna: water tank cleaning from ₹799 (500L to 2000L), plus home cleaning, solar panel cleaning, repair and maintenance.',
         h='Homaclo services and pricing in Satna',
         body='<p>Homaclo is a home services app in Satna, Madhya Pradesh. Water tank cleaning is available to book online today at fixed prices: '
-             '500 litre tank ₹1,000, 750 litre ₹1,500, 1000 litre ₹1,800, 1500 litre ₹2,000 and 2000 litre ₹2,500. We clean overhead tanks and underground sumps '
+             '500 litre tank ₹799, 750 litre ₹999, 1000 litre ₹1,299, 1500 litre ₹1,599 and 2000 litre ₹1,999. We clean overhead tanks and underground sumps '
              'for homes, apartments and businesses.</p><p>Home cleaning, solar panel cleaning, and repair and maintenance services are coming soon to Homaclo.</p>'),
     'book': dict(
         t='Book Water Tank Cleaning in Satna Online | Homaclo',
         d='Book water tank cleaning in Satna in under two minutes. Pick tank size and a 2-hour slot, pay securely online. Save ₹500 on 3+ tanks and ₹100 off with WEL100.',
         h='Book water tank cleaning in Satna',
-        body='<p>Choose your tank size from 500L to 2000L, pick a 2-hour time slot and pay securely online with Razorpay. Prices start at ₹1,000. '
+        body='<p>Choose your tank size from 500L to 2000L, pick a 2-hour time slot and pay securely online with Razorpay. Prices start at ₹799. '
              'Book 3 or more tanks and save ₹500, and use coupon WEL100 for ₹100 off. Trained Homaclo professionals visit your home in Satna.</p>'),
     'reviews': dict(
         t='Customer Reviews | Homaclo Home Services, Satna',
@@ -73,7 +73,7 @@ PAGES = {
 }
 
 HOME_BODY = ('<h1>Homaclo: home cleaning, repair &amp; water tank cleaning in Satna</h1>'
-             '<p>Homaclo is a home services app in Satna, Madhya Pradesh. Book professional water tank cleaning online with fixed prices from ₹1,000, '
+             '<p>Homaclo is a home services app in Satna, Madhya Pradesh. Book professional water tank cleaning online with fixed prices from ₹799, '
              'with home cleaning, solar panel cleaning, repair and maintenance services. Also searched as Homeclo, Home Clo, Homa Clo or Homaclo.in.</p>')
 
 

@@ -6,7 +6,7 @@ import '../../../services/solar_cart.dart';
 import '../../../theme/app_theme.dart';
 
 /// Step 1 (solar): system size dropdown + number of panels (typed or +/-),
-/// ₹100 per panel, minimum 5 panels — same as the website.
+/// ₹80 per panel, minimum 5 panels — same as the website.
 class SolarStep1Widget extends StatefulWidget {
   final VoidCallback onNext;
   const SolarStep1Widget({required this.onNext, super.key});

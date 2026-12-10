@@ -1,11 +1,11 @@
 /* Solar Maintenance & Repair booking (loaded after final.js).
    Flow: services card "Book now" -> booking page, step 1 = the user picks the problem type from a dropdown (inverter, ACDB,
    DCDB, solar not working properly, low voltage / output ...) and describes it in their own words, then the same schedule / address / pay steps as the other
-   services. Flat service charge: Rs 1,000.
+   services. Flat service charge: Rs 799.
    The problem text is stored in the booking's service_name (the bookings table has no notes column) and the booking is
    saved with service_category 'solar' (the only other value the database allows besides 'water_tank'). */
 (function(){
-const REP={on:false,cat:'',note:''},PRICE=1000;
+const REP={on:false,cat:'',note:''},PRICE=799;
 const CATS=['Inverter not working / error','ACDB problem','DCDB problem','Solar not working properly','Low voltage','Low output / less generation','No output at all','Wiring / loose connection / sparking','Panel damaged / hot-spot','Earthing / lightning arrestor','Monitoring / WiFi issue','General checkup & maintenance','Other problem'];
 window.REP=REP;
 
@@ -185,7 +185,7 @@ document.addEventListener('input',e=>{
   const sm=document.querySelector('.bk .sum');if(sm)sync(sm,summaryBox());
 },true);
 
-/* ---- services page: Solar Maintenance & Repair card gets a Book now button (instead of Coming soon) and the Rs 1,000 price ---- */
+/* ---- services page: Solar Maintenance & Repair card gets a Book now button (instead of Coming soon) and the Rs 799 price ---- */
 function fixRep(){
   document.querySelectorAll('#svc .card').forEach(c=>{
     const t=c.textContent;

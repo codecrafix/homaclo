@@ -7,7 +7,7 @@ const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelecto
 const h=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const inr=n=>'₹'+Number(n).toLocaleString('en-IN');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-const PRICES={'500L':1000,'750L':1500,'1000L':1800,'1500L':2000,'2000L':2500};
+const PRICES={'500L':799,'750L':999,'1000L':1299,'1500L':1599,'2000L':1999};
 const SLOTS=['8:00 AM – 10:00 AM','10:00 AM – 12:00 PM','12:00 PM – 2:00 PM','2:00 PM – 4:00 PM','4:00 PM – 6:00 PM'];
 const DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const fmtDate=d=>`${DN[d.getDay()]}, ${d.getDate()} ${MN[d.getMonth()]} ${d.getFullYear()}`;
@@ -214,7 +214,7 @@ function homeView(){
   <p class="lead">Professional, hygienic water tank cleaning with transparent pricing and doorstep service. Book in under two minutes.</p>
   <div class="cta"><a class="btn" href="#/book">Book a cleaning →</a><a class="btn ghost" href="#/services">See pricing</a></div>
   <div class="chips"><span>✔ Food-grade cleaning agents</span><span>✔ No hidden charges</span><span>✔ Secure Razorpay payment</span></div></div>${tankSvg}</div></section>
-  <div class="wrap"><div class="stats"><div class="stat"><b>₹1,000</b><span class="muted">Starting price</span></div><div class="stat"><b>5</b><span class="muted">Tank sizes</span></div><div class="stat"><b id="st-r">—</b><span class="muted">Customer rating</span></div><div class="stat"><b>₹500</b><span class="muted">Off on 3+ tanks</span></div></div></div>
+  <div class="wrap"><div class="stats"><div class="stat"><b>₹799</b><span class="muted">Starting price</span></div><div class="stat"><b>5</b><span class="muted">Tank sizes</span></div><div class="stat"><b id="st-r">—</b><span class="muted">Customer rating</span></div><div class="stat"><b>₹500</b><span class="muted">Off on 3+ tanks</span></div></div></div>
   <section class="sec"><div class="wrap"><div class="head c"><h2>How it works</h2><p>Four simple steps from tap to sparkling tank.</p></div><div class="grid" style="${AF}">
   ${[['Choose','Pick your tank size and quantity.'],['Schedule','Select a date and 2-hour time slot.'],['Pay securely','Pay online with UPI, card or netbanking.'],['We clean','Our trained team arrives and cleans.']].map((x,i)=>`<div class="card hov"><div class="num">${i+1}</div><h4>${x[0]}</h4><p class="muted small">${x[1]}</p></div>`).join('')}</div></div></section>
   <section class="sec alt"><div class="wrap"><div class="head"><h2>Why families choose Homaclo</h2></div><div class="grid g3">

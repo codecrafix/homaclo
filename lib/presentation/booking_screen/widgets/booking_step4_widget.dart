@@ -40,11 +40,11 @@ class _BookingStep4WidgetState extends State<BookingStep4Widget> {
   String? _couponId;
 
   static const Map<String, int> _prices = {
-    '500L': 1000,
-    '750L': 1500,
-    '1000L': 1800,
-    '1500L': 2000,
-    '2000L': 2500,
+    '500L': 799,
+    '750L': 999,
+    '1000L': 1299,
+    '1500L': 1599,
+    '2000L': 1999,
   };
 
   @override

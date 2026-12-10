@@ -4,18 +4,18 @@ enum BookingMode { water, solar, repair }
 
 /// Solar booking state (separate from the water-tank cart so the existing tank
 /// flow stays untouched). Same rules as the website:
-///  * Solar Panel Cleaning: 3-30 kW dropdown, panels x ₹100, minimum 5 panels,
+///  * Solar Panel Cleaning: 3-30 kW dropdown, panels x ₹80, minimum 5 panels,
 ///    up to 500 panels (can be typed)
-///  * Solar Maintenance & Repair: problem type + description, flat ₹1,000
+///  * Solar Maintenance & Repair: problem type + description, flat ₹799
 /// Both are saved with service_category 'solar'.
 class SolarCart extends ChangeNotifier {
   SolarCart._();
   static final SolarCart instance = SolarCart._();
 
-  static const int pricePerPanel = 100;
+  static const int pricePerPanel = 80;
   static const int minPanels = 5;
   static const int maxPanels = 500;
-  static const int repairPrice = 1000;
+  static const int repairPrice = 799;
   static final List<int> kwOptions = List<int>.generate(28, (i) => i + 3); // 3..30
 
   static const List<String> repairCategories = [
