@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Update Homaclo prices. Run from the repo root: python3 tool/update_prices.py
-Discounts are not changed."""
+Discounts are not changed. Leftover matches are saved to tool/price_report.txt."""
 import pathlib
 import re
 
@@ -37,14 +37,14 @@ for name, pairs in EDITS.items():
     print(f"done: {name}")
 
 # List every other place that may still show an old price.
-OLD = r"(?:1,?000|1,?500|1,?800|2,?000|2,?500|100)(?![\d,])"
+OLD = r"(?:1,?000|1,?500|1,?800|2,?000|2,?500|100|400|500)(?![\d,])"
 LEFT = re.compile(
     r"(?:₹|&#8377;|\\u20b9|Rs\.?|(?:price|rate)\w*[\"']?\s*[:=])\s*[\"']?" + OLD,
     re.IGNORECASE)
 SKIP = {".git", "build", "node_modules", "attached_assets", ".dart_tool", "tool"}
 TYPES = {".dart", ".js", ".ts", ".html", ".json", ".xml", ".md", ".sql"}
 
-print("\nPlease check these lines (some may be discounts, which stay):")
+report = []
 for path in sorted(pathlib.Path(".").rglob("*")):
     if path.suffix not in TYPES or SKIP & set(path.parts) or not path.is_file():
         continue
@@ -52,4 +52,7 @@ for path in sorted(pathlib.Path(".").rglob("*")):
     for number, line in enumerate(lines, 1):
         for match in LEFT.finditer(line):
             start = max(match.start() - 40, 0)
-            print(f"{path}:{number}: {line[start:match.end() + 40].strip()}")
+            report.append(f"{path}:{number}: {line[start:match.end() + 40].strip()}")
+
+pathlib.Path("tool/price_report.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
+print(f"\n{len(report)} lines to check, saved in tool/price_report.txt")
